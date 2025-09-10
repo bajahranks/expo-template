@@ -1,10 +1,29 @@
 {
   "expo": {
-    "name": "expo-template",
+    "name": "Expo Template",
     "slug": "expo-template",
     "version": "1.0.0",
+    "scheme": "com.bajah.expotemplate",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
-    "scheme": "expo-template",
+    "android": {
+      "package": "com.bajah.expotemplate",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bajah.expotemplate",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSPhotoLibraryUsageDescription": "Allow expo template to access your photos to set a profile picture."
+      }
+    },
     "web": {
       "bundler": "metro",
       "output": "static",
@@ -13,34 +32,35 @@
     "plugins": [
       "expo-router",
       [
-        "expo-dev-launcher",
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ],
+      [  "expo-dev-launcher",
         {
           "launchMode": "most-recent"
         }
       ],
+      "expo-secure-store",
       "expo-web-browser"
+    ],
+    "assetBundlePatterns": [
+      "**/*"
     ],
     "experiments": {
       "typedRoutes": true,
       "tsconfigPaths": true
     },
-    "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "automatic",
-    "splash": {
-      "image": "./assets/splash.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
-    "assetBundlePatterns": ["**/*"],
-    "ios": {
-      "supportsTablet": true
-    },
-    "android": {
-      "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "32070aed-7d0f-43ca-8a4c-4a55afc50991"
       }
-    }
+    },
+    "owner": "bajah"
   }
 }

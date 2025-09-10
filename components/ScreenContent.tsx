@@ -1,3 +1,4 @@
+import React from 'react';
 import { Text, View } from 'react-native';
 import { StyleSheet } from 'react-native-unistyles';
 
@@ -37,6 +38,6 @@ const styles = StyleSheet.create((theme) => ({
   title: {
     fontSize: 20,
     fontWeight: 'bold',
-    color: theme.colors.typography,
+    color: theme.colors.primary,
   },
 }));

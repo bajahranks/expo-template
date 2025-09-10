@@ -22,6 +22,7 @@ StyleSheet.configure({
     dark: darkTheme,
   },
   settings: {
-    adaptiveThemes: true,
+    adaptiveThemes: false, // set to true to use system theme
+    initialTheme: 'light', // if adaptive theme is true, remove this.
   },
 });

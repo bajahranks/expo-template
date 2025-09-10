@@ -5,7 +5,7 @@ module.exports = function (api) {
   plugins.push([
     'react-native-unistyles/plugin',
     {
-      autoProcessRoot: 'app',
+      root: 'app',
       autoProcessImports: ['~/components'],
     },
   ]);
@@ -14,7 +14,6 @@ module.exports = function (api) {
 
   return {
     presets: ['babel-preset-expo'],
-
     plugins,
   };
 };
